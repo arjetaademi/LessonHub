@@ -15,3 +15,8 @@ test:
   <<: *default
   database: pin_app_test
 
+productin:
+    adapter: postgresql
+    enconding: unicode 
+    url: <%= ENV['DATABASE_URL'] %>
+    pool: 5
