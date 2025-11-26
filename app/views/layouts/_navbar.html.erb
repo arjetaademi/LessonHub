@@ -16,12 +16,12 @@
         <div class="hidden md:flex items-center space-x-6">
           <%= link_to "Lessons", posts_path,
               class: "text-gray-700 hover:text-blue-600 font-medium transition" %>
-
+          <% if !current_user.subscribed? %>
           <%= link_to "Pricing", pricing_path,
-              class: "text-gray-700 hover:text-blue-600 font-medium transition" %>
+              class: "text-gray-700 hover:text-blue-600 font-medium transition" if !current_user  %>
         </div>
       </div>
-
+<% end %>
       <!-- Djathtas: Search + Auth/Profile -->
       <div class="flex items-center space-x-4 md:space-x-6">
         <!-- Search Bar (desktop) -->
