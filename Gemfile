@@ -25,7 +25,7 @@ gem "friendly_id", "~> 5.5", ">= 5.5.1"
 gem "faker"
 gem "stripe"
 
-gem "omniauth-google-oauth2", "~> 0.8.1"
+gem "omniauth-google-oauth2", "~> 1.2.1"
 gem "omniauth-github"
 gem "omniauth"
 gem "omniauth-rails_csrf_protection", "~> 1.0"
